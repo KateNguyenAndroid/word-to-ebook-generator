@@ -1,0 +1,10 @@
+python-docx
+ebooklib
+weasyprint
+beautifulsoup4
+openai
+fastapi
+uvicorn
+pyside6
+pyinstaller
+striprtf

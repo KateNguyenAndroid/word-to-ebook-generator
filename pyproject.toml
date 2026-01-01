@@ -1,0 +1,5 @@
+[project]
+name = "word-to-ebook-generator"
+version = "1.0.0"
+description = "AI-powered Word to eBook Publisher"
+requires-python = ">=3.10"
